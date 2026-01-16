@@ -44,18 +44,6 @@ The goal of these assignments was to deeply understand the mathematical foundati
 
 ---
 
-## Repository Structure
-ml-assignments/
-├── Assignment_1_Linear_Regression.ipynb
-├── Assignment_2_Softmax_Classifier.ipynb
-├── Assignment_3_Multiclass_SVM.ipynb
-├── Assignment_4_Neural_Network.ipynb
-├── Student_Performance.csv
-└── README.md
-
-
----
-
 ## Educational Value
 These assignments reinforce key concepts:
 - Gradient descent & backpropagation
